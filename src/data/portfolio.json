@@ -1,0 +1,264 @@
+{
+  "personal": {
+    "name": "Muhammad Burhaan",
+    "title": "Full Stack Developer",
+    "tagline": "C",
+    "bio": "Passionate developer with expertise in modern web technologies. I love creating stunning, performant applications that make a difference.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "location": "San Francisco, CA",
+    "email": "hello@example.com",
+    "phone": "+1 (555) 123-4567",
+    "social": {
+      "github": "https://github.com/yourusername",
+      "linkedin": "https://linkedin.com/in/yourusername",
+      "twitter": "https://twitter.com/yourusername",
+      "dribbble": "https://dribbble.com/yourusername"
+    }
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Your Name",
+    "description": "I create stunning digital experiences that blend creativity with functionality.",
+    "ctaButtons": [
+      {
+        "text": "View My Work",
+        "link": "#projects",
+        "primary": true
+      },
+      {
+        "text": "Get In Touch",
+        "link": "#contact",
+        "primary": false
+      }
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "description": "With over 5 years of experience in web development, I specialize in creating modern, responsive applications using cutting-edge technologies. My journey in tech has been driven by curiosity and a passion for solving complex problems.",
+    "highlights": [
+      {
+        "title": "5+ Years",
+        "description": "Professional Experience"
+      },
+      {
+        "title": "50+ Projects",
+        "description": "Successfully Delivered"
+      },
+      {
+        "title": "10+ Technologies",
+        "description": "Proficient In"
+      },
+      {
+        "title": "100% Client",
+        "description": "Satisfaction Rate"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "id": 1,
+      "title": "Senior Full Stack Developer",
+      "company": "Tech Company",
+      "period": "2022 - Present",
+      "description": "Leading development of scalable web applications and mentoring junior developers.",
+      "technologies": ["React", "TypeScript", "Node.js", "AWS"],
+      "achievements": [
+        "Improved application performance by 40%",
+        "Led team of 5 developers",
+        "Implemented CI/CD pipeline"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Developer",
+      "company": "Digital Agency",
+      "period": "2020 - 2022",
+      "description": "Developed client projects ranging from e-commerce platforms to SaaS applications.",
+      "technologies": ["Vue.js", "Python", "PostgreSQL", "Docker"],
+      "achievements": [
+        "Delivered 20+ client projects",
+        "Reduced page load times by 60%",
+        "Automated deployment processes"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Junior Developer",
+      "company": "Startup Inc",
+      "period": "2018 - 2020",
+      "description": "Started my journey building responsive web applications and learning modern frameworks.",
+      "technologies": ["JavaScript", "React", "CSS", "MongoDB"],
+      "achievements": [
+        "Built company's main product",
+        "Implemented responsive design",
+        "Collaborated in agile team"
+      ]
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "name": "Frontend",
+        "items": [
+          { "name": "React", "level": 90, "color": "#61DAFB" },
+          { "name": "TypeScript", "level": 85, "color": "#3178C6" },
+          { "name": "Vue.js", "level": 75, "color": "#4FC08D" },
+          { "name": "Tailwind CSS", "level": 90, "color": "#06B6D4" },
+          { "name": "Next.js", "level": 80, "color": "#000000" }
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          { "name": "Node.js", "level": 85, "color": "#339933" },
+          { "name": "Python", "level": 80, "color": "#3776AB" },
+          { "name": "PostgreSQL", "level": 75, "color": "#4169E1" },
+          { "name": "MongoDB", "level": 70, "color": "#47A248" },
+          { "name": "GraphQL", "level": 70, "color": "#E10098" }
+        ]
+      },
+      {
+        "name": "Tools & Others",
+        "items": [
+          { "name": "Git", "level": 90, "color": "#F05032" },
+          { "name": "Docker", "level": 75, "color": "#2496ED" },
+          { "name": "AWS", "level": 70, "color": "#FF9900" },
+          { "name": "Figma", "level": 80, "color": "#F24E1E" },
+          { "name": "CI/CD", "level": 75, "color": "#FF6B6B" }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "A modern e-commerce solution with real-time inventory management and seamless checkout experience.",
+      "image": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600&h=400&fit=crop",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": true,
+      "category": "Full Stack"
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "Collaborative task management tool with real-time updates and team collaboration features.",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
+      "technologies": ["Vue.js", "Python", "PostgreSQL", "WebSocket"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": true,
+      "category": "Full Stack"
+    },
+    {
+      "id": 3,
+      "title": "Weather Dashboard",
+      "description": "Beautiful weather application with detailed forecasts, interactive maps, and location-based alerts.",
+      "image": "https://images.unsplash.com/photo-1592210452989-80231b175fd4?w=600&h=400&fit=crop",
+      "technologies": ["React", "TypeScript", "API Integration", "Chart.js"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": false,
+      "category": "Frontend"
+    },
+    {
+      "id": 4,
+      "title": "Social Media Analytics",
+      "description": "Analytics dashboard for social media metrics with data visualization and reporting features.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      "technologies": ["Next.js", "Python", "TensorFlow", "PostgreSQL"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": false,
+      "category": "Full Stack"
+    },
+    {
+      "id": 5,
+      "title": "Portfolio Template",
+      "description": "Modern portfolio template with dark mode support and smooth animations built with React.",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600&h=400&fit=crop",
+      "technologies": ["React", "Framer Motion", "Tailwind CSS", "Vite"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": false,
+      "category": "Frontend"
+    },
+    {
+      "id": 6,
+      "title": "Real Estate Platform",
+      "description": "Property listing platform with advanced search filters, virtual tours, and agent profiles.",
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e7?w=600&h=400&fit=crop",
+      "technologies": ["Vue.js", "Node.js", "MySQL", "MapBox"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/example",
+      "featured": true,
+      "category": "Full Stack"
+    }
+  ],
+  "contact": {
+    "title": "Get In Touch",
+    "description": "I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!",
+    "email": "hello@example.com",
+    "form": {
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true,
+          "placeholder": "Your Name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "placeholder": "your.email@example.com"
+        },
+        {
+          "name": "subject",
+          "label": "Subject",
+          "type": "text",
+          "required": true,
+          "placeholder": "Project Inquiry"
+        },
+        {
+          "name": "message",
+          "label": "Message",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Tell me about your project..."
+        }
+      ],
+      "submitText": "Send Message"
+    }
+  },
+  "navigation": [
+    {
+      "name": "Home",
+      "href": "#home"
+    },
+    {
+      "name": "About",
+      "href": "#about"
+    },
+    {
+      "name": "Projects",
+      "href": "#projects"
+    },
+    {
+      "name": "Skills",
+      "href": "#skills"
+    },
+    {
+      "name": "Experience",
+      "href": "#experience"
+    },
+    {
+      "name": "Contact",
+      "href": "#contact"
+    }
+  ]
+}
